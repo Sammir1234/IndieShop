@@ -1,0 +1,5 @@
+.env
+storage/games/*
+storage/covers/*
+!storage/games/.gitkeep
+!storage/covers/.gitkeep
